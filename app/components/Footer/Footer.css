@@ -1,0 +1,118 @@
+/* 전체 헤더 */
+footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: #161515;
+  padding: 52px 88px 95px;
+}
+
+/* 플로트 섹션 */
+.float-menu {
+  position: fixed;
+  right: 0;
+  bottom: 90px;
+}
+.float-menu a {
+  display: block;
+  padding: 20px 10px 50px 10px;
+  font-size: 16px;
+  line-height: 22px;
+  color: #FFF;
+  writing-mode: sideways-lr;
+  background-color: var(--Orange, #F54B1E);
+  background-image: url(http://www.yanolja-research.com/images/icon/float_icon.png);
+  background-position: bottom 16px center;
+  background-repeat: no-repeat;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 8px;
+}
+/* 왼쪽 섹션 */
+.footer-area {
+  max-width: 1585.33px;
+  max-height: 2804.97px;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+}
+
+.footer-bottom ul {
+  display: flex;
+  flex-wrap: wrap; 
+  align-items: center;
+  color: #ffffff;
+  opacity: 0.5;
+  font-weight: 100;
+}
+
+.footer-bottom ul li {
+  font-size: 14px;
+  padding: 5px 18px 5px 0px;
+  position: relative;
+}
+.privacy-link {
+  font-size: 17.6px;
+  font-weight: 400;
+}
+.footer-bottom li:not(:first-child)::before {
+  content: "|";
+  position: absolute;
+  left: -10px;
+  top: 20%;
+  background-color: #3E3E3E;
+  opacity: 0.2;
+  font-size: 12px;
+}
+
+.footer-area p {
+  color: #ffffff;
+  opacity: 0.5;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+/* 오른쪽 섹션 */
+.select-wrap {
+  position: relative;
+}
+.select-wrap select {
+  width: 230px;
+  height: 48px;
+  margin-left: 30px;
+  padding: 0 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  border: none;
+  opacity: 0.6;
+  font-size: 0.875rem;
+  color: #fff;
+  appearance: none;
+}
+.select-wrap select option {
+  color: #9b9b9b;
+}
+.select-wrap::after {
+  content: "+";
+  position: absolute;
+  right: 25px;
+  top: 17%;
+  font-size: 20px;
+  color: #9b9b9b;
+  opacity: 0.5;
+  pointer-events: none;    
+}
+
+@media screen and (max-width: 992px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    padding: 52px 20px 95px;
+  }
+  
+  .select-wrap {
+    margin-top: 40px;
+    margin-left: -30px;
+  }
+}
